@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer 6-sided soft-scalloped flower badge in deep teal (#006A65) -->
+    <path
+        android:fillColor="#006A65"
+        android:pathData="M54,23 C60.5,23 64.5,27.8 69.5,30.2 C74.5,32.6 80.2,33.2 81.8,38.5 C83.4,43.8 80.5,48.8 80.5,54 C80.5,59.2 83.4,64.2 81.8,69.5 C80.2,74.8 74.5,75.4 69.5,77.8 C64.5,80.2 60.5,85 54,85 C47.5,85 43.5,80.2 38.5,77.8 C33.5,75.4 27.8,74.8 26.2,69.5 C24.6,64.2 27.5,59.2 27.5,54 C27.5,48.8 24.6,43.8 26.2,38.5 C27.8,33.2 33.5,32.6 38.5,30.2 C43.5,27.8 47.5,23 54,23 Z" />
+
+    <!-- Concentric thin mint scalloped rim (#82D5CE) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#82D5CE"
+        android:strokeWidth="1.6"
+        android:pathData="M54,27.2 C59.6,27.2 63.0,31.3 67.4,33.4 C71.7,35.5 76.6,36.0 78.0,40.6 C79.4,45.2 76.9,49.5 76.9,54 C76.9,58.5 79.4,62.8 78.0,67.4 C76.6,72.0 71.7,72.5 67.4,74.6 C63.0,76.7 59.6,80.8 54,80.8 C48.4,80.8 45.0,76.7 40.6,74.6 C36.3,72.5 31.4,72.0 30.0,67.4 C28.6,62.8 31.1,58.5 31.1,54 C31.1,49.5 28.6,45.2 30.0,40.6 C31.4,36.0 36.3,35.5 40.6,33.4 C45.0,31.3 48.4,27.2 54,27.2 Z" />
+</vector>
